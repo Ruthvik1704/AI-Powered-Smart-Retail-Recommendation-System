@@ -1,0 +1,30 @@
+CUSTOMER SEGMENTATION REPORT
+========================================
+
+Segment sizes:
+Segment
+Bargain Hunter        642
+Regular               469
+At Risk / One-Time    257
+High Value            129
+
+Segment profiles (mean RFM):
+                    Recency  Frequency  Monetary
+Segment                                         
+At Risk / One-Time   437.80       2.34    545.70
+Bargain Hunter       120.03       3.74   1007.14
+High Value            49.50      14.84  15338.54
+Regular               68.84       8.54   3655.67
+
+Logistic Regression accuracy (segment prediction): 0.976
+
+                    precision    recall  f1-score   support
+
+At Risk / One-Time       1.00      0.95      0.98        64
+    Bargain Hunter       0.97      0.99      0.98       161
+        High Value       0.94      0.97      0.95        32
+           Regular       0.98      0.97      0.97       118
+
+          accuracy                           0.98       375
+         macro avg       0.97      0.97      0.97       375
+      weighted avg       0.98      0.98      0.98       375

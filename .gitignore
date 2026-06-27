@@ -1,0 +1,23 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS files
+.DS_Store
+
+# Large raw data (regenerate with `python main.py`, or drop in the real
+# Online Retail II CSV per the README) -- keep this commented out if you'd
+# rather commit the sample data for reviewers who don't want to run the
+# pipeline themselves.
+# data/raw/*.csv
+# data/processed/*.csv
+# data/processed/*.db
+
+# Tableau temp/lock files
+*.twbx.lock
+~$*.twb

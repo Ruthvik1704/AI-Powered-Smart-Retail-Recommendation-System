@@ -1,0 +1,80 @@
+=== Top 10 products by revenue ===
+          Description  StockCode  total_revenue  total_units
+   MODERN NIGHT LIGHT      10088       42987.38          554
+   VINTAGE TABLE LAMP      10023       41220.65          468
+   RUSTIC NIGHT LIGHT      10004       39874.90          522
+CERAMIC STRING LIGHTS      10157       39847.48          451
+  GLASS STRING LIGHTS      10343       36565.12          441
+   MINI STRING LIGHTS      10339       33649.69          443
+   RUSTIC NIGHT LIGHT      10381       33562.96          403
+    GLASS NIGHT LIGHT      10106       33250.89          432
+  GLASS STRING LIGHTS      10254       32121.57          362
+    VINTAGE PLANT POT      10258       31405.44          535
+
+=== Revenue by country ===
+       Country  total_revenue  num_orders  num_customers
+United Kingdom     2100678.78        4007            650
+       Germany      495615.02        1055            184
+        France      450587.87         960            168
+         Spain      377730.44         665            108
+   Netherlands      286667.86         528             85
+       Ireland      211856.28         481             79
+       Belgium      151947.09         379             71
+         Italy      146424.70         333             60
+      Portugal      130789.18         271             46
+     Australia      127713.97         244             46
+
+=== Monthly revenue trend ===
+YearMonth  total_revenue  num_orders
+  2022-01      186203.78         378
+  2022-02      158344.23         330
+  2022-03      206485.04         411
+  2022-04      169493.84         336
+  2022-05      188352.24         367
+  2022-06      205311.84         420
+  2022-07      181563.87         360
+  2022-08      221834.79         399
+  2022-09      187917.39         396
+  2022-10      210882.54         388
+  2022-11      190972.06         387
+  2022-12      209618.54         398
+  2023-01      196240.95         377
+  2023-02      152044.24         336
+  2023-03      200385.96         396
+  2023-04      177510.96         357
+  2023-05      165239.77         364
+  2023-06      195631.07         375
+  2023-07      184541.99         361
+  2023-08      186564.66         368
+  2023-09      164795.27         336
+  2023-10      161448.82         349
+  2023-11      196832.64         363
+  2023-12      181794.70         371
+
+=== Top 10 customers by lifetime value ===
+ CustomerID  lifetime_value  num_orders  avg_order_value
+     100889        27242.79          22          1238.31
+     100338        25522.94          19          1343.31
+     100957        24437.32          24          1018.22
+     100869        24431.95          23          1062.26
+     100457        23983.49          21          1142.07
+     100497        22947.33          23           997.71
+     101193        22410.42          18          1245.02
+     101025        22120.20          18          1228.90
+     101125        21947.78          22           997.63
+     101268        21714.91          18          1206.38
+
+=== Repeat purchase rate ===
+ total_customers  repeat_customers  repeat_rate_pct
+            1497              1307            87.31
+
+=== Sales by day of week ===
+DayOfWeek  total_revenue  num_orders
+ Thursday      658767.88        1265
+   Friday      655131.03        1289
+   Sunday      655082.03        1316
+Wednesday      646821.39        1278
+  Tuesday      642752.19        1300
+ Saturday      625702.61        1286
+   Monday      595754.06        1189
+

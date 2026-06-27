@@ -1,0 +1,22 @@
+SALES FORECASTING REPORT
+========================================
+
+Models compared:
+  1. Baseline: 3-month trailing moving average
+  2. Holt-Winters Exponential Smoothing (additive trend)
+
+Backtest (held-out last 3 months):
+  test_months: ['2023-10', '2023-11', '2023-12']
+  actual: [161448.82, 196832.64, 181794.7]
+  baseline_preds: [np.float64(178633.97), np.float64(176664.63), np.float64(173364.63)]
+  holt_winters_preds: [182635.09, 182181.96, 181728.83]
+  baseline_mae: 15261.08
+  holt_winters_mae: 11967.61
+  baseline_mape_pct: 8.51
+  holt_winters_mape_pct: 6.87
+  error_reduction_pct: 21.6
+
+Forecast for next 3 months (Holt-Winters):
+  2024-01: 182,025.65
+  2024-02: 182,030.96
+  2024-03: 182,036.28

@@ -1,0 +1,15 @@
+RECOMMENDATION ENGINE EVALUATION
+========================================
+
+Method: Item-based collaborative filtering (cosine similarity
+on binarized customer-product purchase matrix), with
+popularity-based fallback for cold-start customers.
+
+Evaluation protocol: leave-last-purchase-out per customer,
+compare Hit Rate@5 against a 'most popular products' baseline.
+
+evaluated_customers: 300
+top_n: 5
+collaborative_hit_rate: 0.0733
+popularity_baseline_hit_rate: 0.0067
+relative_lift_pct: 1000.0
